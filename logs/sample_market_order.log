@@ -1,0 +1,3 @@
+2026-05-20 10:00:00,000 | DEBUG | trading_bot.api | API request: {"method": "POST", "url": "https://testnet.binancefuture.com/fapi/v1/order", "params": {"symbol": "BTCUSDT", "side": "BUY", "type": "MARKET", "quantity": "0.001", "newOrderRespType": "RESULT", "timestamp": 1779242400000, "recvWindow": 5000, "signature": "***"}}
+2026-05-20 10:00:00,450 | DEBUG | trading_bot.api | API response: {"status_code": 200, "body": {"orderId": 123456789, "symbol": "BTCUSDT", "status": "FILLED", "clientOrderId": "test-market-example", "price": "0.00", "avgPrice": "65000.00", "origQty": "0.001", "executedQty": "0.001", "side": "BUY", "type": "MARKET"}}
+
